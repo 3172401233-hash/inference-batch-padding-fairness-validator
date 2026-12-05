@@ -1,0 +1,21 @@
+{
+  "name": "inference-batch-padding-fairness-validator",
+  "version": "1.0.0",
+  "description": "动态 batching 的 padding 浪费、GPU 利用率与租户加权公平性离线校验器（纯数学模拟，不调用真实推理引擎）",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dynamic-batching",
+    "padding",
+    "fairness",
+    "simulation",
+    "node-test"
+  ]
+}
